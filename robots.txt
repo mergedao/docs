@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+Disallow: /mintlify-assets/
+Disallow: /_next/
+Disallow: /cdn-cgi/
+Disallow: /essentials/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /mintlify-assets/
+Disallow: /_next/
+Disallow: /cdn-cgi/
+Disallow: /essentials/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://mcp.vyagent.com/sitemap.xml

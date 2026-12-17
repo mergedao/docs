@@ -174,6 +174,42 @@
     {
       "source": "/quickstart",
       "destination": "/quickstart/server"
+    },
+    {
+      "source": "/essentials/settings",
+      "destination": "/introduction"
+    },
+    {
+      "source": "/introduction-zh",
+      "destination": "/introduction"
+    },
+    {
+      "source": "/quickstart/user-zh",
+      "destination": "/quickstart/user"
+    },
+    {
+      "source": "/quickstart/server-zh",
+      "destination": "/quickstart/server"
+    },
+    {
+      "source": "/quickstart/client-zh",
+      "destination": "/quickstart/client"
+    },
+    {
+      "source": "/sdk/java/mcp-overview-zh",
+      "destination": "/sdk/java/mcp-overview"
+    },
+    {
+      "source": "/sdk/java/mcp-server-zh",
+      "destination": "/sdk/java/mcp-server"
+    },
+    {
+      "source": "/sdk/java/mcp-client-zh",
+      "destination": "/sdk/java/mcp-client"
+    },
+    {
+      "source": "/tutorials/building-mcp-with-llms-zh",
+      "destination": "/tutorials/building-mcp-with-llms"
     }
   ]
 }
