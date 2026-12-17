@@ -9,7 +9,7 @@
   },
   "favicon": "/favicon.svg",
   "banner": {
-    "content": "🔥 合作伙伴福利：[腾讯云国际站全站大促 ↗](https://curl.qcloud.com/qScNGeOC) ｜ [腾讯 WorkBuddy 一句话召唤 AI 专家团 ↗](https://curl.qcloud.com/kmsgnXbm) ｜ [Oktangle 在线 MCP 演练场](https://oktangle.com/zh/agents)",
+    "content": "合作伙伴：[腾讯云国际站全站大促 ↗](https://curl.qcloud.com/qScNGeOC) ｜ [腾讯 WorkBuddy 一句话召唤 AI 专家团 ↗](https://curl.qcloud.com/kmsgnXbm) ｜ [Oktangle 在线 MCP 演练场](https://oktangle.com/zh/agents)",
     "dismissible": true
   },
   "navigation": {
