@@ -311,3 +311,31 @@ MCP 支持动态工具发现：
 - **安全测试**：验证身份验证、授权、输入净化和速率限制
 - **性能测试**：检查负载下的行为、超时处理和资源清理
 - **错误处理**：确保工具通过 MCP 协议正确报告错误并清理资源
+
+## 在线实战：60 秒直连公开 Remote MCP Server 验证 `tools/list` 与 `tools/call`
+
+如果你想立刻验证自己的 MCP 客户端（Claude Code、Cursor、Claude Desktop、Windsurf 或自定义脚本）能否正确解析 `tools/list` 与 `tools/call`，无需本地部署服务端，可以直接调用免鉴权的公开无状态端点 `https://oktangle.com/mcp`（内置 PII 隐私脱敏、JSON 修复、JWT 解码、Token 分块等 10 个确定性工具，零日志）：
+
+```bash
+# 1. 列出全部 10 个 MCP 工具及 JSON Schema
+curl -sS https://oktangle.com/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
+
+# 2. 实际执行 tools/call（修复残缺 JSON）
+curl -sS https://oktangle.com/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"repair_json","arguments":{"input":"{status: '\''ok'\'', items: [1,2,]}"}}}'
+```
+
+<CardGroup cols={3}>
+  <Card title="Oktangle 在线 MCP 演练场" icon="terminal" href="https://oktangle.com/zh/agents">
+    一键复制 Cursor / Claude Code 配置，并在浏览器直接发包实测 POST /mcp。
+  </Card>
+  <Card title="60 秒 Remote MCP 调试指南" icon="book" href="https://oktangle.com/zh/guides/remote-mcp-server-testing-guide">
+    完整覆盖 Streamable HTTP 联调步骤、常见报错排查与工具对比表。
+  </Card>
+  <Card title="免费 AI API 额度目录" icon="sparkles" href="https://freetokenbox.com">
+    开发 MCP Client 需要测试用模型 Key？查看已核查的免费 LLM API 与本地模型选型。
+  </Card>
+</CardGroup>

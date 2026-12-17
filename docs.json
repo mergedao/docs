@@ -8,6 +8,10 @@
     "dark": "#09090b"
   },
   "favicon": "/favicon.svg",
+  "banner": {
+    "content": "🔥 免部署在线实测 Remote MCP Server（10 个免鉴权工具）→ [立即打开 Oktangle 演练场调试 tools/list & tools/call](https://oktangle.com/zh/agents)",
+    "dismissible": true
+  },
   "navigation": {
     "tabs": [
       {
@@ -100,6 +104,21 @@
           "anchor": "规范",
           "href": "https://spec.modelcontextprotocol.io",
           "icon": "book"
+        },
+        {
+          "anchor": "在线 MCP 演练场 (Oktangle)",
+          "href": "https://oktangle.com/zh/agents",
+          "icon": "terminal"
+        },
+        {
+          "anchor": "免费 AI API 额度 (FreeTokenBox)",
+          "href": "https://freetokenbox.com",
+          "icon": "sparkles"
+        },
+        {
+          "anchor": "VYAGENT 开源工具雷达",
+          "href": "https://vyagent.com/radar/",
+          "icon": "radar"
         }
       ]
     }
@@ -109,11 +128,24 @@
     "dark": "/logo/dark.svg"
   },
   "navbar": {
-    "links": [],
+    "links": [
+      {
+        "label": "在线 MCP 调试",
+        "href": "https://oktangle.com/zh/agents"
+      },
+      {
+        "label": "免费 AI API 额度",
+        "href": "https://freetokenbox.com"
+      },
+      {
+        "label": "VYAGENT 雷达",
+        "href": "https://vyagent.com/radar/"
+      }
+    ],
     "primary": {
       "type": "button",
-      "label": "GitHub",
-      "href": "https://github.com/modelcontextprotocol"
+      "label": "免费试调 /mcp",
+      "href": "https://oktangle.com/zh/agents"
     }
   },
   "seo": {
